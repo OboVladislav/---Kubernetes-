@@ -1,0 +1,6 @@
+PASS | hello -> positive
+PASS | hello great -> positive
+PASS | terrible awful -> negative
+PASS | meeting tomorrow -> neutral
+PASS | отлично хорошо -> positive
+PASS | xyzabc -> neutral

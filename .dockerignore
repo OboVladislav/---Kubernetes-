@@ -1,0 +1,9 @@
+target
+.git
+.idea
+evidence
+monitoring
+k8s
+scripts
+*.pdf
+*.pptx
